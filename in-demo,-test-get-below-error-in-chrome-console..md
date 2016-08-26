@@ -1,0 +1,2 @@
+in demo, test get below error in chrome console.
+XMLHttpRequest cannot load http://upload.qiniu.com/. Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://lenage.com' is therefore not allowed access. The response had HTTP status code 501.
